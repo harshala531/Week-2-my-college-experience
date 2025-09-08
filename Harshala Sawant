@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head> 
+    <meta charset= "UTF-8"/>
+    <title> WEEK 2</title></head>
+
+    <body>
+        <!-- This is my Week 2 homework -->
+
+        
+            <h1> College so far </h1>
+            <p style ="color:blue"> Design is FUN!</p>
+          
+<br> <p>Hi, I’m <em><i> Harshala Sawant</i></em>
+I’m studying design in New York, and the experience has been both
+humbling and energizing. My courses have pushed me to think in systems
+and stories; studio critiques taught me the value of
+<em>iterating in public</em> and receiving feedback with curiosity. I’ve
+grown most through collaborative projects that blend illustration,
+typography, and user-centered thinking. </p>
+
+<p> <br>
+When I graduate, <i>I want to work at the intersection of visual design and
+storytelling</i>—ideally as a brand/experience designer who can also write.
+I’m excited by projects that make culture more accessible for kids (I’m
+developing a children’s book!) and by campaigns that spotlight
+underrepresented voices. An ethical value I care about is
+<em>empathy</em>—design should listen first and respect the people it
+serves. For fun, I sketch, walk the city, and write poetry. My favorite
+food is biryani. One thing I want people to know about me: I’m
+relentless about learning and tend to turn obstacles into creative
+prompts.
+</p>
+<img 
+      src="https://upload.wikimedia.org/wikipedia/commons/a/a1/Statue_of_Liberty_7.jpg" 
+      alt="Statue of Liberty in New York Harbor with blue sky">
+    
+    <blockquote>
+“We are what we repeatedly do. Excellence, then, is not an act but a
+habit.”
+</blockquote>
+</body>
+</html>
